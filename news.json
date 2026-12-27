@@ -1,0 +1,169 @@
+[
+ {
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "135,5 triệu",
+    "note": "đồng/lượng"
+   },
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "18.631",
+    "note": "đồng/lít, giá tối đa từ 24/12"
+   },
+   {
+    "label": "VN-Index",
+    "value": "1.573,14",
+    "note": "điểm, chốt tuần 21–25/12"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Vàng",
+    "title": "SJC đắt hơn vàng thế giới khoảng 21 triệu đồng/lượng",
+    "body": "Vàng miếng SJC vẫn quanh mức 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
+    "source": "Một Thế Giới",
+    "url": "https://1thegioi.vn/gia-vang-hom-nay-27-12-sjc-dat-hon-the-gioi-21-trieu-ai-huong-loi-va-ai-ganh-rui-ro-263843.html"
+   },
+   {
+    "tag": "Xăng dầu",
+    "title": "Giá xăng dầu trong nước đi ngang",
+    "body": "Giá tối đa vẫn theo kỳ điều hành 24/12: xăng E5 RON 92 là 17.903 đồng/lít, E10 RON 95-III là 18.631 đồng/lít, dầu diesel 0.05S là 22.357 đồng/lít.",
+    "source": "Bóng Đá Plus",
+    "url": "https://bongdaplus.vn/bong-da-cuoc-song/gia-xang-dau-hom-nay-27-12-di-ngang-5358302612.html"
+   },
+   {
+    "tag": "Dầu thế giới",
+    "title": "Dầu thế giới đi ngang, chờ kỳ điều hành cuối năm",
+    "body": "Sáng 27/12, dầu Brent khoảng 87,99 USD/thùng và WTI khoảng 80,63 USD/thùng.",
+    "source": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/gia-xang-dau-hom-nay-2712-dau-the-gioi-di-ngang-cho-ky-dieu-hanh-cuoi-nam-post918620.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Tuần cuối năm: VN-Index được dự báo có nhịp hồi kèm rung lắc",
+    "body": "ASEANSC đưa ra vùng hỗ trợ 1.550–1.570 điểm và kháng cự gần 1.600–1.620 điểm. Theo Vietnam.vn, tuần 21–25/12 chỉ số giảm 4,27%.",
+    "source": "Chứng khoán ASEAN",
+    "url": "https://www.aseansc.com.vn/bao-cao-co-hoi-dau-tu-tuan-28-12-2026-01-01-2027/"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "USD ngân hàng giảm về quanh 26.100 đồng",
+    "body": "Tin ngày 26/12: bốn ngân hàng lớn bán USD ở mức 26.079–26.100 đồng/USD. Tỷ giá trung tâm là 25.701 đồng/USD.",
+    "source": "Index.vn",
+    "url": "https://index.vn/tin-tuc/ty-gia-ngay-hom-nay-26-12-2026-usd-ngan-hang-quanh-26-100-dong-euro-va-gbp-giam"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "135,5 triệu",
+    "note": "đồng/lượng, không đổi so với hôm qua"
+   },
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "18.631",
+    "note": "đồng/lít, giá tối đa từ 24/12"
+   },
+   {
+    "label": "Tỷ giá trung tâm",
+    "value": "25.701",
+    "note": "đồng/USD"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC giữ mức 135,5 triệu, thế giới hụt đà",
+    "body": "Vàng miếng SJC đứng ở khoảng 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra, không đổi so với sáng hôm trước.",
+    "source": "Công Thương",
+    "url": "https://congthuong.vn/gia-vang-hom-nay-26-12-sjc-giu-dinh-the-gioi-hut-da-485502.html"
+   },
+   {
+    "tag": "Xăng dầu",
+    "title": "Giá xăng dầu trong nước đứng yên",
+    "body": "Giá vẫn theo kỳ điều hành ngày 24/12: xăng E5 RON 92 tối đa 17.903 đồng/lít, E10 RON 95-III tối đa 18.631 đồng/lít, dầu diesel 0.05S tối đa 22.357 đồng/lít.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-xang-dau-hom-nay-26-12-dung-yen"
+   },
+   {
+    "tag": "Dầu thế giới",
+    "title": "Dầu WTI giảm còn 80,93 USD/thùng",
+    "body": "Theo số liệu chiều tối 25/12, WTI giảm 0,36 USD/thùng, còn dầu Brent ở mức 90,80 USD/thùng.",
+    "source": "Việt Báo",
+    "url": "https://vietbao.vn/gia-xang-dau-hom-nay-2612-gia-dau-wti-giam-con-8093-usdthung-620009.html"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "Tỷ giá trung tâm ở mức 25.701 đồng/USD",
+    "body": "Mức này thấp hơn 12 đồng so với 25.713 đồng/USD của ngày 24/12.",
+    "source": "Việt Báo",
+    "url": "https://vietbao.vn/ty-gia-usd-hom-nay-2612-ty-gia-trung-tam-o-muc-25701-dongusd-620008.html"
+   },
+   {
+    "tag": "Tiêu dùng",
+    "title": "Hàng Tết đầy ắp siêu thị, chợ ở TP.HCM",
+    "body": "Bài ngày 23/12 cho biết hàng Tết đã lên đầy kệ và đang chờ khách mua.",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/hang-tet-day-ap-cac-sieu-thi-cho-o-tphcm-cho-khach-mua-20261223152311497.htm"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "135,5 triệu",
+    "note": "đồng/lượng"
+   },
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "18.630",
+    "note": "đồng/lít, theo PVOIL"
+   },
+   {
+    "label": "Dầu diesel 0,001S-V",
+    "value": "24.450",
+    "note": "đồng/lít, theo PVOIL"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC tăng 1 triệu đồng/lượng",
+    "body": "Vàng miếng SJC được niêm yết khoảng 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
+    "source": "Ngôi Sao",
+    "url": "https://ngoisao.vn/theo-dong-su-kien/tin-nong-trong-ngay/gia-vang-hom-nay-25-12-2026-tang-manh-sjc-tang-1-trieu-dong-luong-d498161.html"
+   },
+   {
+    "tag": "Xăng dầu",
+    "title": "Bảng giá PVOIL: xăng E10 hơn 18.000 đồng/lít",
+    "body": "Xăng E10 RON 95-III ở mức 18.630 đồng/lít, dầu diesel 0,001S-V ở mức 24.450 đồng/lít.",
+    "source": "Techz",
+    "url": "https://techz.vn/210-1226-5-gia-xang-dau-hom-nay-chieu-25-12-cap-nhat-bang-gia-pvoil-xang-e10-chi-hon-18000-dong-lit-ylt722192.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index xuống dưới mốc 1.600 điểm",
+    "body": "Bản tin thị trường ngày 25/12 cũng ghi nhận giá vàng tăng mạnh và giá xăng đồng loạt đi lên.",
+    "source": "HTV",
+    "url": "https://htv.vn/thi-truong-ngay-25-12-vang-tang-manh-len-1355-trieu-dong-luong-gia-xang-dong-loat-di-len-vn-index-thung-moc-1600-diem-newzmoney-222261225071340889.htm"
+   },
+   {
+    "tag": "Tiêu dùng",
+    "title": "Mùa Tết 2027: có tiền nhưng chưa sẵn sàng chi tiêu",
+    "body": "Bài ngày 19/12 cho rằng kinh tế và thu nhập có tín hiệu tích cực, nhưng người tiêu dùng vẫn chưa thực sự tự tin khi chi tiền.",
+    "source": "VietnamFinance",
+    "url": "https://vietnamfinance.vn/mua-tet-2027-nguoi-tieu-dung-co-tien-nhung-chua-san-sang-chi-tieu-d155374.html"
+   }
+  ]
+ }
+]
