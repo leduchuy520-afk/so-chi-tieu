@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "135,5 triệu",
+    "note": "đồng/lượng, không đổi"
+   },
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "18.631",
+    "note": "đồng/lít, giá tối đa từ 24/12"
+   },
+   {
+    "label": "Tỷ giá trung tâm",
+    "value": "25.701",
+    "note": "đồng/USD"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Hải quan",
+    "title": "Dự thảo thông tư mới về thủ tục hải quan và quản lý thuế",
+    "body": "Văn bản đang lấy ý kiến, dự kiến có hiệu lực từ 1/3/2027 và thay thế Thông tư 38/2015/TT-BTC cùng các văn bản sửa đổi.",
+    "source": "LuatVietnam",
+    "url": "https://luatvietnam.vn/xuat-nhap-khau/du-thao-thong-tu-quy-dinh-chi-tiet-luat-hai-quan-va-nghi-dinh-2027-ve-thu-tuc-hai-quan-448399-d10.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Doanh nghiệp góp ý văn bản hướng dẫn Luật Hải quan sửa đổi",
+    "body": "Cục Hải quan lấy ý kiến về 1 dự thảo nghị định và 2 dự thảo thông tư. Bài đăng trước ngày 28/12.",
+    "source": "Thời báo Tài chính Việt Nam",
+    "url": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-gop-y-van-ban-huong-dan-luat-hai-quan-sua-doi-204390.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Loạt chính sách mới về hải quan, thuế xuất nhập khẩu",
+    "body": "Bài tổng hợp các thay đổi tác động đến doanh nghiệp xuất nhập khẩu, đăng trước ngày 28/12.",
+    "source": "VietNamNet (qua Báo Mới)",
+    "url": "https://baomoi.com/loat-chinh-sach-moi-ve-hai-quan-thue-xuat-nhap-khau-tac-dong-den-doanh-nghiep-c56601989.epi"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Hôm nay xét xử phúc thẩm 38 bị cáo trong vụ ma túy VN10",
+    "body": "Phiên tòa tại TP.HCM dự kiến kéo dài đến hết ngày 31/12.",
+    "source": "Bảo vệ Pháp luật (qua Báo Mới)",
+    "url": "https://baomoi.com/ngay-28-12-se-xet-xu-phuc-tham-38-bi-cao-trong-dai-an-ma-tuy-vn10-c56720140.epi"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Mở lại phiên phúc thẩm vụ nhận hối lộ tại một viện pháp y tâm thần",
+    "body": "Phiên tòa mở ngày 28/12 tại Hà Nội, xem xét kháng cáo của 37 bị cáo, trong đó có cựu viện trưởng.",
+    "source": "An ninh Thủ đô",
+    "url": "https://anninhthudo.vn/mo-lai-phien-toa-phuc-tham-xet-khang-cao-cua-cuu-vien-truong-nhan-hoi-lo-va-36-bi-cao-lien-quan-post681550.antd"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Thái Nguyên: khởi tố 7 bị can trong vụ trộm cáp ngầm",
+    "body": "Tin ngày 25/12. Công an điều tra hành vi trộm cắp và tiêu thụ hơn 413 m dây cáp.",
+    "source": "Công Luận",
+    "url": "https://congluan.vn/lam-nghe-lap-dat-cap-ngam-nhom-tho-o-thai-nguyen-trom-hon-413m-day-ban-lay-gan-900-trieu-dong-post372508.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Khởi tố 3 người bị cáo buộc lợi dụng danh nghĩa báo chí để trục lợi",
+    "body": "Tin ngày 24/12, theo Công an tỉnh Cao Bằng. Vụ án đang được điều tra mở rộng.",
+    "source": "Báo Tin tức",
+    "url": "https://baotintuc.vn/khoi-to-tam-giam-3-doi-tuong-loi-dung-danh-nghia-bao-chi-post1413699.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Cần Thơ: bắt tạm giam 5 người trong 2 vụ cố ý gây thương tích",
+    "body": "Tin ngày 22/12. Cơ quan điều tra đang củng cố hồ sơ.",
+    "source": "Công an TP. Cần Thơ",
+    "url": "https://congan.cantho.gov.vn/phong-chong-toi-pham/khoi-to-bat-tam-giam-05-doi-tuong-trong-02-vu-co-y-gay-thuong-tich-13003.html"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC đứng giá sáng đầu tuần",
+    "body": "Vàng miếng 131,5 triệu đồng/lượng mua vào, 135,5 triệu đồng/lượng bán ra. Vàng nhẫn SJC 131,3–135,3 triệu đồng/lượng.",
+    "source": "Báo Nghệ An",
+    "url": "https://baonghean.vn/gia-vang-hom-nay-28-12-2026-gia-vang-sjc-btmc-btmh-pnj-doji-gia-nhan-9999-va-vang-quoc-te-10358763.html"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng thế giới bước vào tuần giao dịch cuối năm",
+    "body": "Giá vàng thế giới khoảng 3.635 USD/ounce theo các bản tin sáng 28/12.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-28-12-vang-truoc-cuoc-thu-lua-cuoi-nam"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng nhẫn cuối tuần bán ra thế nào?",
+    "body": "Tin ngày 27/12. Giá vàng nhẫn giữa các thương hiệu chênh nhau khá rõ, nên so giá trước khi mua.",
+    "source": "Saostar",
+    "url": "https://saostar.vn/sac-mau-cuoc-song/vang-nhan-cuoi-tuan-ban-ra-the-nao-202612270942245594.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Mốc 1.600 điểm là phép thử của VN-Index tuần này",
+    "body": "VN-Index đóng cửa ngày 25/12 ở 1.573,14 điểm.",
+    "source": "Tạp chí Kinh tế Tài chính",
+    "url": "https://tapchikinhtetaichinh.vn/vn-index-hoi-phuc-moc-1-600-diem-la-phep-thu-tuan-toi-176542.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index mất mốc 1.600 điểm trước ngày hợp nhất sàn",
+    "body": "Tuần 21–25/12 chỉ số giảm 4,27%. Hôm nay là phiên đầu tiên cổ phiếu HNX giao dịch trên HoSE.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/vn-index-mat-moc-1-600-diem-tuan-giao-dich-do-lua-truoc-gio-g-hop-nhat"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Lực cầu quay trở lại sớm hơn kỳ vọng",
+    "body": "Bài đăng tuần trước, nhận định VN-Index sẽ kiểm chứng mốc 1.600 điểm.",
+    "source": "VietnamPlus",
+    "url": "https://www.vietnamplus.vn/luc-cau-quay-tro-lai-som-hon-ky-vong-vn-index-kiem-chung-moc-1600-diem-post1156850.vnp"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Dự báo giá xăng dầu kỳ 31/12 đi ngang",
+    "body": "Kỳ điều chỉnh tiếp theo lúc 15h thứ Năm 31/12. Nếu Brent giữ 88–92 USD/thùng, giá cơ sở có thể tăng hoặc giảm khoảng 300 đồng/lít. Nếu thuế VAT trở lại 10%, xăng E10 có thể lên khoảng 20.500 đồng/lít.",
+    "source": "Chợ Giá",
+    "url": "https://chogia.vn/du-bao-gia-xang-dau-ky-31-12-2026-di-ngang-cho-vat-79355/"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "USD có khả năng giữ đà tăng trong tuần cuối năm",
+    "body": "Tỷ giá trung tâm ở mức 25.701 đồng/USD.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/ty-gia-usd-hom-nay-28-12-dong-usd-co-kha-nang-duy-tri-da-tang-trong-tuan-giao-dich-cuoi-nam"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "Chỉ số USD chấm dứt chuỗi 8 tuần tăng",
+    "body": "Tin ngày 27/12. Chỉ số DXY quanh 106,12 điểm.",
+    "source": "Index.vn",
+    "url": "https://index.vn/tin-tuc/ty-gia-ngay-hom-nay-27-12-2026-usd-ngan-hang-giam-sau-dxy-chung-lai-o-106-12-diem"
+   }
+  ]
+ },
+ {
   "id": "2026-12-27",
   "date": "2026-12-27",
   "rates": [
