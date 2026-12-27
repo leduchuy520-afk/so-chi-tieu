@@ -21,6 +21,62 @@
   ],
   "items": [
    {
+    "tag": "Hải quan",
+    "title": "Luật Hải quan sửa đổi 2026 có hiệu lực từ 1/3/2027",
+    "body": "Tin ngày 26/11. Hồ sơ chuyển sang dữ liệu điện tử, người khai không phải nộp lại giấy tờ đã có trên hệ thống một cửa quốc gia.",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/quy-dinh-moi-tai-luat-hai-quan-sua-doi-2026-co-hieu-luc-tu-132027-185261126141647452.htm"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Điểm mới của Luật Hải quan sửa đổi",
+    "body": "Hàng mua bán qua sàn thương mại điện tử phải làm thủ tục hải quan. Hàng gửi kho ngoại quan được lưu tối đa 24 tháng, bỏ thủ tục gia hạn.",
+    "source": "LuatVietnam",
+    "url": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-hai-quan-sua-doi-2026-883-111950-article.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Quy trình hải quan điện tử cho hàng chuyển phát nhanh",
+    "body": "Quyết định 1933/QĐ-CHQ ban hành ngày 3/12, áp dụng cho hàng xuất nhập khẩu nhóm 1 và nhóm 2 gửi qua chuyển phát nhanh quốc tế.",
+    "source": "LuatVietnam",
+    "url": "https://luatvietnam.vn/xuat-nhap-khau/quyet-dinh-1933-qd-chq-2026-quy-trinh-thu-tuc-hai-quan-dien-tu-hang-hoa-xuat-nhap-khau-459212-d1.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "11 container khai chở 270 tấn hàng, thực tế chỉ có 26 kg mì",
+    "body": "Tin ngày 25/12. Hải quan đã vào cuộc điều tra.",
+    "source": "Kenh14",
+    "url": "https://kenh14.vn/phat-hien-11-container-khai-cho-270-tan-hang-thuc-te-chi-cho-26-kg-mi-hai-quan-lap-tuc-vao-cuoc-dieu-tra-215261225101434321.chn"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Bộ luật Hình sự (sửa đổi) có hiệu lực từ 1/3/2027",
+    "body": "Quốc hội thông qua ngày 20/11, gồm 417 điều. Hành vi xảy ra trước ngày 1/3/2027 vẫn áp dụng Bộ luật Hình sự 2015.",
+    "source": "Nhân Dân",
+    "url": "https://nhandan.vn/quoc-hoi-thong-qua-bo-luat-hinh-su-sua-doi-post1004287.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Bỏ hình phạt tử hình với một số tội danh",
+    "body": "Đây là một thay đổi trong Bộ luật Hình sự (sửa đổi) được thông qua ngày 20/11.",
+    "source": "Công an Nhân dân",
+    "url": "https://cand.vn/quoc-hoi-thong-qua-bo-luat-hinh-su-sua-doi-bo-hinh-phat-tu-hinh-doi-voi-mot-so-toi-danh-post828305.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Xét xử vụ VTM: cựu tổng giám đốc xin giảm nhẹ hình phạt",
+    "body": "Phần tranh luận của phiên sơ thẩm kết thúc tối 26/12. Vụ án liên quan đến cáo buộc nhận hối lộ 62 tỷ đồng.",
+    "source": "Tiền Phong",
+    "url": "https://tienphong.vn/nhan-hoi-lo-62-ty-dong-cuu-tong-giam-doc-vtm-xin-giam-nhe-hinh-phat-post1906654.tpo"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Lâm Đồng: khởi tố vụ phòng khám chui có người giả danh bác sĩ",
+    "body": "Tin tối 26/12. Công an tỉnh khởi tố 3 bị can về tội lừa đảo chiếm đoạt tài sản.",
+    "source": "Tiền Phong",
+    "url": "https://tienphong.vn/lam-dong-khoi-to-chu-co-so-phong-kham-chui-co-nhan-vien-gia-danh-bac-si-post1906556.tpo"
+   },
+   {
     "tag": "Vàng",
     "title": "SJC đắt hơn vàng thế giới khoảng 21 triệu đồng/lượng",
     "body": "Vàng miếng SJC vẫn quanh mức 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
@@ -28,18 +84,25 @@
     "url": "https://1thegioi.vn/gia-vang-hom-nay-27-12-sjc-dat-hon-the-gioi-21-trieu-ai-huong-loi-va-ai-ganh-rui-ro-263843.html"
    },
    {
-    "tag": "Xăng dầu",
-    "title": "Giá xăng dầu trong nước đi ngang",
-    "body": "Giá tối đa vẫn theo kỳ điều hành 24/12: xăng E5 RON 92 là 17.903 đồng/lít, E10 RON 95-III là 18.631 đồng/lít, dầu diesel 0.05S là 22.357 đồng/lít.",
-    "source": "Bóng Đá Plus",
-    "url": "https://bongdaplus.vn/bong-da-cuoc-song/gia-xang-dau-hom-nay-27-12-di-ngang-5358302612.html"
+    "tag": "Vàng",
+    "title": "Vàng thế giới chờ biến động trong tuần cuối năm",
+    "body": "Giá quanh 3.637 USD/ounce. Hai vùng cần theo dõi khi thị trường mở lại là 3.600–3.610 và 3.660–3.670 USD/ounce.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-27-12-2026-cho-bien-dong-trong-tuan-cuoi-nam"
    },
    {
-    "tag": "Dầu thế giới",
-    "title": "Dầu thế giới đi ngang, chờ kỳ điều hành cuối năm",
-    "body": "Sáng 27/12, dầu Brent khoảng 87,99 USD/thùng và WTI khoảng 80,63 USD/thùng.",
-    "source": "Báo Lào Cai",
-    "url": "https://baolaocai.vn/gia-xang-dau-hom-nay-2712-dau-the-gioi-di-ngang-cho-ky-dieu-hanh-cuoi-nam-post918620.html"
+    "tag": "Chứng khoán",
+    "title": "299 cổ phiếu HNX lên HoSE từ ngày 28/12",
+    "body": "Giá tham chiếu phiên đầu là giá đóng cửa ngày 23/12 trên HNX. Biên độ giá giảm từ 10% xuống 7%.",
+    "source": "Chợ Giá",
+    "url": "https://chogia.vn/vn-index-giu-1573-diem-299-ma-hnx-len-hose-tu-28-12-79345/"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Lưu ý khi cổ phiếu “chuyển nhà” sang HoSE",
+    "body": "Tuần trước VN-Index giảm 70,19 điểm, khối ngoại bán ròng khoảng 966 tỷ đồng trên HoSE.",
+    "source": "Tiền Phong",
+    "url": "https://tienphong.vn/luu-y-viec-co-phieu-chuyen-nha-post1906605.tpo"
    },
    {
     "tag": "Chứng khoán",
@@ -47,6 +110,27 @@
     "body": "ASEANSC đưa ra vùng hỗ trợ 1.550–1.570 điểm và kháng cự gần 1.600–1.620 điểm. Theo Vietnam.vn, tuần 21–25/12 chỉ số giảm 4,27%.",
     "source": "Chứng khoán ASEAN",
     "url": "https://www.aseansc.com.vn/bao-cao-co-hoi-dau-tu-tuan-28-12-2026-01-01-2027/"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Tuần qua Brent tăng nhẹ, WTI giảm nhẹ",
+    "body": "Kết tuần, Brent ở mức 90,8 USD/thùng, tăng 0,9%. WTI ở mức 80,93 USD/thùng, giảm 0,4%.",
+    "source": "Doanh nghiệp Hội nhập",
+    "url": "https://doanhnghiephoinhap.vn/gia-xang-dau-hom-nay-27122026-dau-the-gioi-tuan-qua-ghi-nhan-brent-tang-nhe-wti-lui-buoc-157640.html"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Giá xăng dầu trong nước đi ngang",
+    "body": "Giá tối đa vẫn theo kỳ điều hành 24/12: xăng E5 RON 92 là 17.903 đồng/lít, E10 RON 95-III là 18.631 đồng/lít, dầu diesel 0.05S là 22.357 đồng/lít.",
+    "source": "Bóng Đá Plus",
+    "url": "https://bongdaplus.vn/bong-da-cuoc-song/gia-xang-dau-hom-nay-27-12-di-ngang-5358302612.html"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Dầu thế giới đi ngang, chờ kỳ điều hành cuối năm",
+    "body": "Sáng 27/12, dầu Brent khoảng 87,99 USD/thùng và WTI khoảng 80,63 USD/thùng.",
+    "source": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/gia-xang-dau-hom-nay-2712-dau-the-gioi-di-ngang-cho-ky-dieu-hanh-cuoi-nam-post918620.html"
    },
    {
     "tag": "Tỷ giá",

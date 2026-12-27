@@ -50,6 +50,7 @@ section{margin-bottom:36px}section>h2{margin-bottom:14px}
 .n{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line)}.n h2{font-size:21px;line-height:1.25;margin-bottom:6px}.n a{color:inherit;text-underline-offset:4px}.n p{max-width:68ch}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.n{grid-template-columns:minmax(0,1fr)}}
 @supports not (inset:0){.row>*,.month>*,.tools>*,.amt>*,.cats label,nav a{margin-right:8px}.row>*,.cats label{margin-bottom:8px}}
+.topics{padding-top:20px}.topics button{border-radius:22px;margin:0 8px 8px 0}.topics button[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:var(--on)}
 </style></head><body>
 <header><div class="w"><h1>Sổ chi tiêu</h1><nav><a href="#chi-tieu">Chi tiêu</a><a href="#tin-tuc">Tin tức</a></nav></div></header>
 <main id="vx">
@@ -73,7 +74,7 @@ section{margin-bottom:36px}section>h2{margin-bottom:14px}
  <section><h2>Các khoản đã ghi</h2><div class="tools"><input id="q" type="search" placeholder="Tìm ghi chú" aria-label="Tìm ghi chú"><select id="fc" aria-label="Lọc danh mục"><option value="">Mọi danh mục</option></select></div><div id="list"></div></section>
  <section><h2>Sao lưu</h2><p class="mut" style="margin-bottom:12px">Sổ chỉ nằm trên máy này. Thỉnh thoảng hãy tải một bản sao lưu.</p><button id="out">Tải bản sao lưu</button> <button id="in">Khôi phục</button><input type="file" id="file" accept=".json,application/json" hidden></section>
 </div></div></main>
-<main id="vn" hidden><div class="band"><div class="w"><div class="row"><h2 id="nt">Tin tức</h2><select id="nd" aria-label="Chọn ngày" hidden></select></div><div class="rates" id="rates" style="margin-top:20px"></div></div></div><div class="w" id="news" style="padding-top:12px;padding-bottom:48px"><p class="mut">Đang tải tin…</p></div></main>
+<main id="vn" hidden><div class="band"><div class="w"><div class="row"><h2 id="nt">Tin tức</h2><select id="nd" aria-label="Chọn ngày" hidden></select></div><div class="rates" id="rates" style="margin-top:20px"></div></div></div><div class="w topics" id="topics" hidden></div><div class="w" id="news" style="padding-top:12px;padding-bottom:48px"><p class="mut">Đang tải tin…</p></div></main>
 <div id="msg" role="status" hidden><span></span><button>Hoàn tác</button></div>
 <script>
 {
@@ -133,12 +134,14 @@ function sub(){off&&off();rows=[];loaded=false;draw();if(!col)return;
   if(s.metadata.fromCache&&s.empty&&!loaded)return;
   rows=s.docs.map(d=>Object.assign({},d.data(),{id:d.id})).filter(r=>typeof r.amount==='number'&&/^\d{4}-\d\d-\d\d$/.test(r.date)).map(r=>Object.assign({},r,{note:String(r.note||''),cat:String(r.cat||'Khác'),at:+r.at||0}));loaded=true;draw()},
   ()=>{clearTimeout(t);$('state').textContent='Mất kết nối với sổ. Hãy mở lại trang.'})}
-let days=[];
+let days=[],topic='';
 function news(){const d=days.find(x=>x.id===$('nd').value)||days[0];
  if(!d){fill($('news'),el('p',{className:'empty',textContent:'Chưa có bản tin nào.'}));return}
  $('nt').textContent='Tin ngày '+dm(d.id);
  fill($('rates'),...(d.rates||[]).map(r=>el('div',{},el('div',{textContent:r.label}),el('div',{className:'big',textContent:r.value}),el('div',{textContent:r.note||''}))));
- fill($('news'),...(d.items||[]).map(n=>{const ok=/^https:\/\//.test(n.url||'');return el('article',{className:'n'},el('span',{className:'mut',textContent:n.tag||''}),el('div',{},el('h2',{},ok?el('a',{href:n.url,target:'_blank',rel:'noopener',textContent:n.title}):String(n.title)),el('p',{textContent:n.body||''}),el('p',{className:'mut',textContent:'Nguồn: '+(n.source||'')})))}),el('p',{className:'mut',style:'padding-top:16px',textContent:'Tin do Claude tổng hợp từ kết quả tìm kiếm. Giá thay đổi trong ngày, hãy mở nguồn để kiểm tra trước khi giao dịch.'}))}
+ const its=d.items||[],tags=its.map(x=>x.tag).filter((x,i,a)=>x&&a.indexOf(x)===i);if(tags.indexOf(topic)<0)topic='';
+ $('topics').hidden=tags.length<2;fill($('topics'),...[''].concat(tags).map(x=>{const b=el('button',{type:'button',textContent:(x||'Tất cả')+' ('+its.filter(n=>!x||n.tag===x).length+')',onclick:()=>{topic=x;news();const c=$('topics').querySelector('[aria-pressed=true]');if(c)c.focus()}});b.setAttribute('aria-pressed',String(x===topic));return b}));
+ fill($('news'),...its.filter(x=>!topic||x.tag===topic).map(n=>{const ok=/^https:\/\//.test(n.url||'');return el('article',{className:'n'},el('span',{className:'mut',textContent:n.tag||''}),el('div',{},el('h2',{},ok?el('a',{href:n.url,target:'_blank',rel:'noopener',textContent:n.title}):String(n.title)),el('p',{textContent:n.body||''}),el('p',{className:'mut',textContent:'Nguồn: '+(n.source||'')})))}),el('p',{className:'mut',style:'padding-top:16px',textContent:'Tin do Claude tổng hợp từ kết quả tìm kiếm. Giá thay đổi trong ngày, hãy mở nguồn để kiểm tra trước khi giao dịch.'}))}
 $('nd').onchange=news;
 const route=()=>{const n=location.hash==='#tin-tuc';$('vn').hidden=!n;$('vx').hidden=n;document.querySelectorAll('nav a').forEach((a,i)=>i===+n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
 addEventListener('hashchange',route);route();draw();
