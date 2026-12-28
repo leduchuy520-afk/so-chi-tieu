@@ -1,5 +1,140 @@
 [
  {
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "134,4 triệu",
+    "note": "đồng/lượng, giảm 1,1 triệu"
+   },
+   {
+    "label": "VN-Index",
+    "value": "1.556,94",
+    "note": "điểm, giảm 1,03% ngày 28/12"
+   },
+   {
+    "label": "Tỷ giá trung tâm",
+    "value": "25.696",
+    "note": "đồng/USD"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Hải quan",
+    "title": "Hàng nhập qua sàn online từ 1 triệu đồng trở xuống được miễn thuế nhập khẩu",
+    "body": "Theo Nghị định 417/2026/NĐ-CP ban hành tháng 11, áp dụng từ 1/3/2027. Mức 1 triệu đồng tính theo trị giá hải quan của mỗi đơn hàng.",
+    "source": "Báo Phú Thọ",
+    "url": "https://baophutho.vn/tu-1-3-2027-mien-thue-voi-hang-nhap-khau-qua-nen-tang-thuong-mai-dien-tu-duoi-1-trieu-dong-265803.htm"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Nghị định 417: cách tính miễn thuế và khai hải quan",
+    "body": "Mỗi người mua được miễn tối đa 48 triệu đồng mỗi năm. Miễn thuế nhập khẩu nhưng vẫn phải nộp thuế VAT.",
+    "source": "Veratax",
+    "url": "https://www.veratax.com.vn/tin-tuc/nghi-dinh-417-2026-nd-cp-mien-thue-nhap-khau-hang-tmdt-duoi-1-trieu"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Thủ tục hải quan mới cho hàng xuất nhập khẩu qua thương mại điện tử",
+    "body": "Quy định áp dụng cả với hàng gửi qua bưu chính và chuyển phát nhanh, có hiệu lực từ 1/3/2027.",
+    "source": "An ninh Thủ đô",
+    "url": "https://anninhthudo.vn/quy-dinh-thu-tuc-hai-quan-moi-doi-voi-hang-hoa-xuat-nhap-khau-qua-thuong-mai-dien-tu-post676888.antd"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Hoãn phiên phúc thẩm vụ ma túy VN10",
+    "body": "Phiên tòa ngày 28/12 bị hoãn vì có luật sư vắng mặt và xin hoãn. Dự kiến mở lại ngày 25/1/2027.",
+    "source": "Công Lý",
+    "url": "https://congly.vn/vu-ma-tuy-vn10-hoan-phien-toa-phuc-tham-voi-38-bi-cao-khang-cao-553895.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Đồng Nai: tìm bị hại trong vụ nghi lừa “chạy” giấy phép xây dựng",
+    "body": "Tin ngày 27/12. Công an đã khởi tố một bị can và kêu gọi người bị hại đến trình báo.",
+    "source": "Công an Nhân dân (qua Báo Mới)",
+    "url": "https://baomoi.com/tim-bi-hai-trong-vu-lua-chay-giay-phep-xay-dung-va-giay-to-dat-c56859527.epi"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Tuyên Quang: truy tìm nghi can trong một vụ án mạng gia đình",
+    "body": "Công an tỉnh đã khởi tố vụ án và một bị can. Bài đăng trước ngày 29/12.",
+    "source": "Công an Nhân dân",
+    "url": "https://cand.vn/rao-riet-truy-bat-nghi-can-sat-hai-vo-tai-nha-roi-tau-thoat-post831719.html"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC giảm 1,1 triệu đồng/lượng",
+    "body": "Vàng miếng còn 130,4 triệu đồng/lượng mua vào và 134,4 triệu đồng/lượng bán ra. Vàng nhẫn SJC 130,2–134,2 triệu đồng/lượng.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-29-12-2026-gia-vang-sjc-btmc-btmh-pnj-doji-gia-nhan-9999-va-vang-quoc-te"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng thế giới lùi về quanh 3.600 USD/ounce",
+    "body": "Các nguồn ghi từ 3.595 đến 3.602 USD/ounce, tùy thời điểm cập nhật.",
+    "source": "Vietnam.vn",
+    "url": "https://vietnam.vn/gia-vang-hom-nay-29-12-sjc-lao-doc-vang-the-gioi-chao-dao"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng miếng và vàng nhẫn giảm liên tục trong ngày 28/12",
+    "body": "Bản tin tối 28/12 cũng nhắc đến dự báo vàng “ngược dòng” trong năm 2027.",
+    "source": "Techz",
+    "url": "https://www.techz.vn/216-1226-1-gia-vang-hom-nay-toi-28-12-vang-mieng-va-vang-nhan-giam-lien-tuc-du-bao-nam-2027-nguoc-dong-ylt722506.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index rơi xuống mức thấp nhất năm",
+    "body": "Phiên 28/12, chỉ số giảm 16,2 điểm, còn 1.556,94 điểm.",
+    "source": "Thương Gia",
+    "url": "https://thuonggiaonline.vn/vn-index-roi-xuong-day-thap-nhat-nam-co-hoi-bat-day-van-chua-ro-rang-post576428.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Khối ngoại mua ròng gần 177 tỷ đồng dù thị trường giảm",
+    "body": "Số liệu phiên 28/12 trên HoSE.",
+    "source": "Vietnam.vn",
+    "url": "https://vietnam.vn/infographic-chung-khoan-ngay-28-12-vn-index-giam-16-2-diem-khoi-ngoai-mua-rong-gan-177-ty-dong"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Chỉ số lao dốc cuối phiên trong ngày HoSE đón 299 cổ phiếu mới",
+    "body": "Sáng 28/12 VN-Index có lúc tăng hơn 10 điểm, sau đó giảm mạnh từ đầu phiên chiều.",
+    "source": "MoneyF",
+    "url": "https://moneyf.vn/vn-index-lao-doc-cuoi-phien-trong-ngay-hose-don-29-0x072tua"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Dầu WTI giảm, Brent tăng nhẹ",
+    "body": "Sáng 29/12, WTI ở mức 80,12 USD/thùng, Brent 88,07 USD/thùng. Một số nguồn khác ghi giá Brent cao hơn.",
+    "source": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/gia-xang-dau-hom-nay-29122026-dau-wti-giam-brent-tang-nhe-post918794.html"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Giá dầu hạ nhiệt trước diễn biến mới tại Trung Đông",
+    "body": "Dầu WTI giao tháng 2/2027 giảm 0,9%, còn 80,24 USD/thùng.",
+    "source": "Báo Tin tức (qua Báo Mới)",
+    "url": "https://baomoi.com/gia-dau-ha-nhiet-truoc-nhung-dien-bien-moi-tai-trung-dong-c56865906.epi"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Giá xăng dầu trong nước giữ nguyên, chờ kỳ 31/12",
+    "body": "Giá vẫn theo mức công bố từ 15h ngày 24/12. Bài báo dự báo giá sắp giảm tiếp.",
+    "source": "Techz",
+    "url": "https://www.techz.vn/187-1226-5-bang-gia-xang-dau-29-12-mot-mat-hang-giam-gan-8500-dong-lit-sau-3-thang-du-bao-sap-giam-tiep-ylt722527.html"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "Đồng USD bật tăng",
+    "body": "Tỷ giá trung tâm ở mức 25.696 đồng/USD, thấp hơn 5 đồng so với mức 25.701 của tuần trước.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/ty-gia-usd-hom-nay-29-12-dong-usd-bat-tang"
+   }
+  ]
+ },
+ {
   "id": "2026-12-28",
   "date": "2026-12-28",
   "rates": [
