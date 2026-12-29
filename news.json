@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "134,4 triệu",
+    "note": "đồng/lượng, không đổi"
+   },
+   {
+    "label": "VN-Index",
+    "value": "1.571,66",
+    "note": "điểm, tăng 0,95% ngày 29/12"
+   },
+   {
+    "label": "Tỷ giá trung tâm",
+    "value": "25.700",
+    "note": "đồng/USD"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Hải quan",
+    "title": "Hải quan phát hiện hơn 22.400 vụ vi phạm trong năm 2026",
+    "body": "Trị giá hàng hóa hơn 26.270 tỷ đồng. Riêng kỳ 15/11–14/12 có 1.848 vụ.",
+    "source": "Doanh nghiệp Hội nhập",
+    "url": "https://doanhnghiephoinhap.vn/hai-quan-phat-hien-hon-22400-vu-vi-pham-trong-nam-2026-tri-gia-hang-hoa-hon-26270-ty-dong-157753.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Ngành Hải quan thu 522.883 tỷ đồng, vượt chỉ tiêu năm",
+    "body": "Số liệu tính đến ngày 15/12. Cả năm ước đạt 535.000 tỷ đồng, bằng 118,6% dự toán.",
+    "source": "Công Luận",
+    "url": "https://congluan.vn/nganh-hai-quan-khoi-thong-giao-thuong-tao-da-tang-thu-post372094.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Hải quan khu vực X thu giữ hơn 86 kg ma túy",
+    "body": "Số liệu từ đầu năm 2026. Đơn vị đang siết kiểm soát dịp cao điểm trước Tết 2027.",
+    "source": "Thời báo Tài chính Việt Nam",
+    "url": "https://thoibaotaichinhvietnam.vn/hai-quan-khu-vuc-x-thu-giu-hon-86-kg-ma-tuy-siet-kiem-soat-dip-cao-diem-tet-2027-207780.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Lào Cai: xử lý 47 vụ buôn bán, vận chuyển hàng trái phép",
+    "body": "Số liệu của Hải quan cửa khẩu quốc tế Lào Cai từ đầu năm đến ngày 8/12.",
+    "source": "Thương hiệu và Công luận",
+    "url": "https://thuonghieucongluan.com.vn/hai-quan-cua-khau-lao-cai-xu-ly-47-vu-buon-ban-van-chuyen-hang-hoa-trai-phep-a344933.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Tuyên Quang: tuyên án vụ chiếm đoạt hơn 270 tỷ đồng trên mạng",
+    "body": "Bản án sơ thẩm ngày 29/12 có mức cao nhất 18 năm tù, thấp nhất 2 năm 6 tháng tù.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/thuc-hanh-quyen-cong-to-kiem-sat-xet-xu-vu-an-chiem-doat-tai-san-tren-khong-gian-mang-voi-so-tien-hon-270-ty-dong"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Tòa trả hồ sơ, yêu cầu điều tra bổ sung vụ Công ty Triệu Nụ Cười",
+    "body": "Vụ án tại Hà Nội chưa có phán quyết.",
+    "source": "Việt Giải Trí",
+    "url": "https://vietgiaitri.com/toa-tra-ho-so-yeu-cau-dieu-tra-bo-sung-vu-cong-ty-trieu-nu-cuoi-20261230i7846181/"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Phú Thọ: thực nghiệm điều tra vụ án gây rối trật tự công cộng",
+    "body": "Viện kiểm sát tham gia kiểm sát buổi thực nghiệm. Vụ án đang được điều tra.",
+    "source": "Bảo vệ Pháp luật (qua Báo Mới)",
+    "url": "https://baomoi.com/kiem-sat-thuc-nghiem-dieu-tra-vu-an-gay-roi-trat-tu-cong-cong-tai-phu-tho-c56879566.epi"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC đứng giá sau phiên giảm mạnh",
+    "body": "Vàng miếng 130,4 triệu đồng/lượng mua vào, 134,4 triệu đồng/lượng bán ra. Vàng nhẫn SJC 130,2–134,2 triệu đồng/lượng.",
+    "source": "Báo Nghệ An",
+    "url": "https://baonghean.vn/gia-vang-hom-nay-30-12-2026-gia-vang-sjc-btmc-btmh-pnj-doji-gia-nhan-9999-va-vang-quoc-te-10358900.html"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng đón lực mua trở lại",
+    "body": "Nhiều báo ghi giá thế giới quanh 3.608 USD/ounce. Bài viết cho rằng năm 2027 giá có khả năng tiến gần đỉnh lịch sử.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-30-12-2026-don-luc-mua-tro-lai-nam-2027-co-kha-nang-tien-gan-muc-dinh-lich-su"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Có dự báo áp lực giảm giá vàng vẫn chiếm ưu thế",
+    "body": "Nhận định đăng ngày 29/12, trái chiều với bài trên.",
+    "source": "Doanh nghiệp Hội nhập",
+    "url": "https://doanhnghiephoinhap.vn/du-bao-gia-vang-ngay-mai-30122026-ap-luc-giam-van-chiem-uu-the-157957.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index đảo chiều tăng gần 15 điểm",
+    "body": "Phiên 29/12, chỉ số tăng 14,72 điểm, lên 1.571,66 điểm.",
+    "source": "Công Luận",
+    "url": "https://congluan.vn/chung-khoan-hom-nay-29122026-vn-index-dao-chieu-tang-gan-15-diem-post372871.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Khối ngoại chi hơn 550 tỷ đồng mua ròng cổ phiếu",
+    "body": "Số liệu phiên 29/12, là phiên mua ròng thứ hai liên tiếp.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/chung-khoan-phien-29-12-sac-xanh-quay-lai-khoi-ngoai-chi-hon-550-ty-gom-rong-co-phieu"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index có cơ hội thử thách mốc 1.600 điểm",
+    "body": "Tổng hợp nhận định sau phiên hồi phục ngày 29/12.",
+    "source": "VnEconomy (qua Báo Mới)",
+    "url": "https://baomoi.com/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem-c56879523.epi"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Dầu Brent giảm còn 90,15 USD/thùng",
+    "body": "Giá chốt ngày 28/12. Dầu WTI còn 79,89 USD/thùng.",
+    "source": "Index.vn",
+    "url": "https://index.vn/tin-tuc/gia-xang-dau-hom-nay-ngay-29-12-2026-brent-giam-con-90-15-usd-thung"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Xăng dầu trong nước sắp điều chỉnh vào 15h ngày mai",
+    "body": "Tin ngày 29/12. Kỳ điều chỉnh rơi vào thứ Năm 31/12.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-xang-dau-hom-nay-29-12-the-gioi-di-xuong-trong-nuoc-sap-dieu-chinh"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "USD tại các ngân hàng đồng loạt tăng",
+    "body": "Mức tăng từ 40 đến 111 đồng/USD.",
+    "source": "Hà Nội Mới",
+    "url": "https://hanoimoi.vn/ty-gia-usd-tai-cac-ngan-hang-dong-loat-tang-40-111-dong-usd-1772932.html"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "Giá USD trong nước và quốc tế cùng tăng",
+    "body": "Tin tối 29/12.",
+    "source": "Dân trí",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-usd-trong-nuoc-va-quoc-te-cung-tang-20261229202004492.htm"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29",
   "date": "2026-12-29",
   "rates": [
