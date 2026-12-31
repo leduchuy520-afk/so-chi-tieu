@@ -1,5 +1,147 @@
 [
  {
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "rates": [
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "20.790",
+    "note": "đồng/lít từ 0h ngày 1/1"
+   },
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "133,1 triệu",
+    "note": "đồng/lượng"
+   },
+   {
+    "label": "VN-Index",
+    "value": "1.579,95",
+    "note": "điểm, chốt năm 2026"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Hải quan",
+    "title": "Linh kiện xe máy điện xuất khẩu được hưởng thuế nhập khẩu 0%",
+    "body": "Theo Nghị định 448/2026/NĐ-CP, áp dụng từ 1/2/2027. Chương trình ưu đãi kéo dài đến hết năm 2029.",
+    "source": "Báo Pháp luật Việt Nam",
+    "url": "https://baophapluat.vn/tu-1-2-2027-uu-dai-thue-nhap-khau-0-doi-voi-linh-kien-san-xuat-xe-may-dien-chay-pin-xuat-khau.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Quảng Ninh: hải quan xử lý 661 vụ vi phạm trong năm",
+    "body": "Số liệu của Chi cục Hải quan khu vực VIII từ 15/12/2025, trị giá hơn 12 tỷ đồng.",
+    "source": "Báo Quảng Ninh",
+    "url": "https://baoquangninh.vn/hai-quan-khu-vuc-viii-tang-cuong-kiem-soat-dau-tranh-chong-buon-lau-post3432673.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Nhận diện thủ đoạn mới, ngăn hàng lậu trà trộn qua biên giới",
+    "body": "Bài đăng cuối tháng 12, trong đợt cao điểm chống buôn lậu trước Tết.",
+    "source": "Công Lý",
+    "url": "https://congly.vn/nhan-dien-thu-doan-moi-ngan-hang-lau-tra-tron-qua-bien-gioi-554529.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Ngành Hải quan và những dấu ấn năm 2026",
+    "body": "Bài tổng kết hoạt động của ngành trong năm qua.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/nganh-hai-quan-dat-nhieu-dau-an-trong-nam-2026"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "TP.HCM: đề nghị 20 năm tù với một bị cáo vụ “chạy” lý lịch tư pháp",
+    "body": "Phiên sơ thẩm ngày 31/12 xét xử 16 bị cáo. Đây là đề nghị của Viện kiểm sát, tòa chưa tuyên án.",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/cuu-truong-phong-bi-de-nghi-20-nam-tu-vi-nhan-tien-ti-chay-ly-lich-tu-phap-18526123117360656.htm"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Quảng Ninh: khởi tố 13 người trong vụ bắt giữ trái pháp luật 6 thiếu niên",
+    "body": "Tin ngày 31/12. Các bị can từ 16 đến 19 tuổi, vụ án đang được điều tra.",
+    "source": "Tiền Phong",
+    "url": "https://tienphong.vn/khoi-to-13-doi-tuong-lien-quan-vu-bat-giu-trai-phap-luat-6-thieu-nien-o-quang-ninh-post1908016.tpo"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Đà Nẵng: khởi tố một giám đốc trong vụ đổ chất thải trái phép",
+    "body": "Quyết định ngày 30/12, điều tra về hành vi gây ô nhiễm môi trường.",
+    "source": "VietnamPlus",
+    "url": "https://www.vietnamplus.vn/da-nang-khoi-to-giam-doc-doanh-nghiep-do-hang-nghin-tan-chat-thai-trai-phep-post1157749.vnp"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "TP.HCM: khởi tố, tạm giam 14 người trong hai vụ án ma túy",
+    "body": "Tin ngày 31/12, tại phường Vũng Tàu.",
+    "source": "Công an Nhân dân",
+    "url": "https://cand.vn/tp-ho-chi-minh-khoi-to-14-doi-tuong-lien-quan-den-ma-tuy-post832071.html"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Giá vàng sáng đầu năm mới",
+    "body": "Vàng miếng SJC 129,1–133,1 triệu đồng/lượng. Vàng nhẫn SJC 128,9–132,9 triệu đồng/lượng.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-1-1-2027-gia-vang-sjc-btmc-btmh-pnj-doji-gia-nhan-9999-va-vang-quoc-te"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC có lúc giảm thêm 1,2 triệu đồng trong phiên cuối năm",
+    "body": "Tin ngày 31/12.",
+    "source": "VietnamPlus",
+    "url": "https://www.vietnamplus.vn/gia-vang-mieng-sjc-tiep-tuc-giam-them-12-trieu-dong-phien-cuoi-nam-post1157634.vnp"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Chiều 31/12 vàng tăng trở lại",
+    "body": "Vàng miếng SJC tăng 1,1 triệu đồng/lượng, vàng nhẫn tăng đến 2 triệu đồng/lượng so với buổi sáng.",
+    "source": "Techz",
+    "url": "https://www.techz.vn/216-1226-1-cap-nhat-gia-vang-hom-nay-chieu-31-12-sjc-va-vang-nhan-9999-tang-them-2-trieu-dong-luong-ylt722886.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VN-Index chốt năm 2026 ở 1.579,95 điểm",
+    "body": "Phiên 31/12 tăng 5,49 điểm. Cả năm chỉ số giảm khoảng 11,46%.",
+    "source": "VietnamPlus",
+    "url": "https://www.vietnamplus.vn/chung-khoan-khep-nam-2026-trong-sac-xanh-vn-index-van-mat-hon-11-post1157732.vnp"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Khối ngoại mua ròng phiên cuối cùng của năm",
+    "body": "Khoảng 316 tỷ đồng trên ba sàn ngày 31/12, phiên mua ròng thứ tư liên tiếp.",
+    "source": "Thời báo Tài chính Việt Nam",
+    "url": "https://thoibaotaichinhvietnam.vn/khoi-ngoai-mua-rong-trong-phien-giao-dich-cuoi-cung-cua-nam-2026-209371.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Kỳ vọng gì cho chứng khoán năm 2027?",
+    "body": "Nhận định sau phiên giao dịch cuối năm 31/12.",
+    "source": "VOV",
+    "url": "https://vov.vn/thi-truong/vn-index-ket-phien-cuoi-nam-trong-sac-xanh-ky-vong-gi-cho-nam-2027-post1802577.vov"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Giá xăng tăng hơn 2.000 đồng/lít sau hai lần điều chỉnh",
+    "body": "Từ 0h ngày 1/1, xăng E10 RON 95-III lên 20.790 đồng/lít và E5 RON 92 lên 19.960 đồng/lít, do thay đổi thuế.",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/gia-xang-tang-them-hon-2-000-dong-mot-lit-sau-hai-nac-dieu-chinh-5162120.html"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Kỳ điều chỉnh 15h ngày 31/12: xăng tăng, dầu diesel giảm",
+    "body": "Xăng E10 tăng 270 đồng, lên 18.900 đồng/lít. Dầu diesel giảm 840 đồng, còn 21.510 đồng/lít, trước khi tính thuế mới từ 1/1.",
+    "source": "Báo Gia Lai",
+    "url": "https://baogialai.com.vn/chieu-31-12-xang-e10-len-18900-donglit-dau-diesel-giam-840-dong-post610465.html"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "Giá USD tăng tại nhiều ngân hàng lớn",
+    "body": "Cuối ngày 31/12, Vietcombank mua vào 25.790 đồng/USD, bán ra 26.200 đồng/USD. Tỷ giá trung tâm 25.706 đồng/USD.",
+    "source": "Việt Báo",
+    "url": "https://vietbao.vn/ty-gia-usd-hom-nay-11-gia-usd-tang-nhanh-tai-nhieu-ngan-hang-lon-620530.html"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31",
   "date": "2026-12-31",
   "rates": [
