@@ -1,5 +1,154 @@
 [
  {
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "rates": [
+   {
+    "label": "Vàng miếng SJC bán ra",
+    "value": "133,1 triệu",
+    "note": "đồng/lượng, không đổi"
+   },
+   {
+    "label": "Dầu Brent",
+    "value": "90,33",
+    "note": "USD/thùng, chốt ngày 31/12"
+   },
+   {
+    "label": "Xăng E10 RON 95-III",
+    "value": "20.790",
+    "note": "đồng/lít từ ngày 1/1"
+   }
+  ],
+  "items": [
+   {
+    "tag": "Hải quan",
+    "title": "Từ 1/1, khóa tài khoản khai hải quan chưa làm sạch dữ liệu",
+    "body": "Áp dụng với tài khoản VNACCS của doanh nghiệp chưa cập nhật trước 31/12/2026. Tài khoản được mở lại sau khi bổ sung đủ thông tin. Bài đăng tháng 10/2026.",
+    "source": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/tu-1-1-2027-doanh-nghiep-se-bi-khoa-tai-khoan-hai-quan-neu-chua-cap-nhat-du-lieu-100261028113442973.htm"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Hải quan Cẩm Phả thông quan hơn 73.000 tấn than ngày đầu năm",
+    "body": "Lô than nhiệt nhập khẩu từ Mozambique, làm thủ tục ngày 1/1.",
+    "source": "Báo Quảng Ninh",
+    "url": "https://baoquangninh.vn/hai-quan-cam-pha-thong-quan-lo-hang-hon-73000-tan-than-trong-ngay-dau-nam-moi-post3432940.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Quảng Ninh thu gần 20 tỷ đồng từ những chuyến hàng đầu năm",
+    "body": "Tin ngày 1/1 về các lô hàng làm thủ tục đầu tiên của năm 2027.",
+    "source": "Công Lý",
+    "url": "https://congly.vn/quang-ninh-gan-20-ty-dong-ngan-sach-tu-nhung-chuyen-hang-dau-nam-2027-554650.html"
+   },
+   {
+    "tag": "Hải quan",
+    "title": "Cửa khẩu vẫn thông quan trong kỳ nghỉ Tết Dương lịch",
+    "body": "Hoạt động xuất nhập khẩu diễn ra thông suốt trong ngày nghỉ.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/dong-hang-khong-nghi-giao-thuong-thong-suot"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "TP.HCM: khởi tố một người bị cáo buộc tung tin giả về nhóm thanh niên nhiễm HIV",
+    "body": "Tin ngày 1/1. Công an xác định nội dung lan truyền là sai sự thật, vụ việc đang được điều tra.",
+    "source": "VietnamPlus",
+    "url": "https://vietnamplus.vn/khoi-to-doi-tuong-tung-tin-gia-ve-nhom-thanh-nien-nhiem-hiv-tan-cong-nguoi-dan-post1157894.vnp"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Sắp xét xử 181 bị cáo trong vụ mua bán 1,1 tỷ dữ liệu cá nhân",
+    "body": "Phiên tòa tại TP.HCM dự kiến từ ngày 12/1 đến 29/1/2027.",
+    "source": "Soha",
+    "url": "https://soha.vn/xet-xu-181-bi-cao-trong-duong-day-mua-ban-11-ty-du-lieu-ca-nhan-1982612191551501.htm"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Vụ án Công ty Cây xanh Công Minh ra tòa từ ngày 8/1",
+    "body": "Phiên sơ thẩm tại TP.HCM dự kiến kéo dài đến 15/1, liên quan 1.218 dự án ở 38 tỉnh, thành.",
+    "source": "Kiến Thức",
+    "url": "https://kienthuc.net.vn/gan-ngay-xet-xu-vu-an-cong-ty-cay-xanh-cong-minh-chu-tich-chua-ra-trinh-dien-post1655320.html"
+   },
+   {
+    "tag": "Hình sự",
+    "title": "Vĩnh Long: ngày 21/1 xét xử 6 cựu cán bộ công an, kiểm sát",
+    "body": "Các bị cáo bị truy tố về tội không truy cứu trách nhiệm hình sự người có tội.",
+    "source": "Thanh Niên",
+    "url": "https://thanhnien.vn/khi-nao-xet-xu-6-cuu-can-bo-cong-an-kiem-sat-khong-truy-cuu-nguoi-co-toi-185261218072827558.htm"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng SJC đứng giá cuối tuần đầu năm",
+    "body": "Vàng miếng 129,1–133,1 triệu đồng/lượng. Vàng nhẫn SJC 128,9–132,9 triệu đồng/lượng.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-vang-hom-nay-2-1-2027-gia-vang-sjc-btmc-btmh-pnj-doji-gia-nhan-9999-va-vang-quoc-te"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng nhẫn DOJI tăng 500.000 đồng/lượng",
+    "body": "Cập nhật giá vàng sáng 2/1.",
+    "source": "VOV",
+    "url": "https://vov.vn/thi-truong/gia-vang-hom-nay-21-vang-nhan-doji-tang-500000-dongluong-post1802785.vov"
+   },
+   {
+    "tag": "Vàng",
+    "title": "Vàng nhẫn một số thương hiệu đắt hơn vàng miếng SJC",
+    "body": "Tin ngày 1/1. Giá vàng thế giới tăng mạnh, trong nước ít biến động.",
+    "source": "Nhân Dân",
+    "url": "https://nhandan.vn/gia-vang-ngay-11-the-gioi-bat-tang-manh-trong-nuoc-it-bien-dong-trong-phien-giao-dich-dau-nam-moi-post1014795.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "VinaCapital dự báo VN-Index tăng 10–13% trong năm 2027",
+    "body": "Đây là dự báo của một công ty quản lý quỹ, chỉ nên tham khảo.",
+    "source": "Diễn đàn Doanh nghiệp",
+    "url": "https://diendandoanhnghiep.vn/du-bao-vn-index-se-tang-khoang-10-13-trong-nam-2027-10189752.html"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Các dự báo VN-Index năm 2027 dao động từ 1.600 đến 2.000 điểm",
+    "body": "Lãi suất được xem là yếu tố chi phối thị trường.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/vn-index-nam-2027-duoc-du-bao-dao-dong-tu-1-600-den-2-000-diem-lai-suat-giu-vai-tro-chi-phoi"
+   },
+   {
+    "tag": "Chứng khoán",
+    "title": "Chứng khoán 2027: dòng tiền sẽ quyết định dư địa tăng",
+    "body": "Bài nhận định đăng cuối tháng 12/2026.",
+    "source": "Việt Báo",
+    "url": "https://vietbao.vn/vn-index-nam-2027-dong-tien-se-quyet-dinh-du-dia-tang-truong-619623.html"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Giá dầu thế giới tăng vọt trong phiên cuối năm",
+    "body": "Ngày 31/12, dầu Brent tăng 7,1%, lên 90,33 USD/thùng. Dầu WTI tăng 5,9%, lên 80,87 USD/thùng.",
+    "source": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/gia-xang-dau-hom-nay-1-1-2027-gia-dau-the-gioi-tang-vot"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Dầu tăng mạnh trước căng thẳng Mỹ – Iran",
+    "body": "Tin ngày 1/1. Giá dầu năm 2026 có mức tăng theo năm lớn nhất kể từ 2021.",
+    "source": "VOV",
+    "url": "https://vov.vn/thi-truong/gia-xang-dau-hom-nay-11-gia-dau-tang-7-truoc-cang-thang-my-iran-post1802565.vov"
+   },
+   {
+    "tag": "Dầu",
+    "title": "Xăng dầu trong nước đồng loạt tăng từ 0h ngày 1/1",
+    "body": "Nguyên nhân là thuế VAT với xăng dầu trở lại mức 10%.",
+    "source": "Báo Lào Cai",
+    "url": "https://baolaocai.vn/gia-xang-dau-hom-nay-112027-dong-loat-tang-manh-tu-0h-post919068.html"
+   },
+   {
+    "tag": "Tỷ giá",
+    "title": "USD trong nước giảm trong năm 2026 dù DXY tăng gần 9%",
+    "body": "Tổng kết thị trường tiền tệ tuần 28–31/12.",
+    "source": "Thời báo Tài chính Việt Nam",
+    "url": "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-28-31-12-bom-rong-hon-82-nghin-ty-dong-usd-trong-nuoc-giam-du-dxy-tang-gan-9-209382.html"
+   }
+  ]
+ },
+ {
   "id": "2027-01-01",
   "date": "2027-01-01",
   "rates": [
